@@ -1,3 +1,5 @@
-# 10 Changelog
+# 10 Changelog — LaundryLogger & Documentation Suite
 
-- **v1.0.0 (2026-10-24)**: Initial release of the Technical Documentation Engineering capability suite, Diátaxis operationalization, LaundryLogger validation, and GitHub Wiki synchronization.
+## [1.1.0] - 2026-10-24
+- Upgraded documentation engineering suite from stub headers to exhaustive, code-grounded implementation specifications.
+- Deployed full Diátaxis wiki documentation suite to GitHub Wiki.

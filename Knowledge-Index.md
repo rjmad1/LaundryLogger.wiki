@@ -1,3 +1,3 @@
-# 09 Knowledge Index
+# 09 Knowledge Index — Master Document Directory
 
-Master index covering all documentation files under `technical_documentation_engineering/`, references, taxonomies, templates, skills, evaluations, and audit reports.
+Master index tracking all engineering specifications, Diátaxis guides, architectural decision records, and operational registers.

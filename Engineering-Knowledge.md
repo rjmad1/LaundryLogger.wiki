@@ -1,5 +1,11 @@
-# 02 Engineering Knowledge
+# 02 Engineering Knowledge — Clean Architecture & BLoC Implementation
 
-- **Architecture**: Modular capability suite with 10 core Hermes skills (`documentation-orchestrator`, `documentation-research`, `requirements-engineering`, `architecture-documentation`, `api-contract-documentation`, `data-documentation`, `operations-and-security-documentation`, `technical-documentation-review`, `documentation-quality-gates`, `documentation-maintenance`).
-- **Frameworks**: arc42, C4 model, Diátaxis, OpenAPI 3.1, AsyncAPI, ISO/IEEE standards.
-- **Quality Gates**: Minimum weighted score 85/100, zero tolerance for fabricated evidence or unverified assertions.
+## 1. Layered Architecture
+LaundryLogger strictly enforces Clean Architecture boundaries:
+- **Domain Layer (`lib/domain/`)**: Pure Dart entities (`LaundryItem`, `HouseholdMember`), use cases (`GetItemsUseCase`, `ProcessHandOffUseCase`), and repository interfaces.
+- **Data Layer (`lib/data/`)**: Concrete repository implementations, SQLite database helpers, local data sources, and JSON backup serializers.
+- **Presentation Layer (`lib/presentation/`)**: Flutter widgets, screens, and BLoC / Cubit state management classes (`LaundryBloc`, `SpendSummaryCubit`).
+
+## 2. Dependency Injection & State Management
+- **DI Container**: Managed via `get_it` service locator for singleton repository and database instances.
+- **Reactive State**: `flutter_bloc` emits immutable state transitions (`LaundryLoading`, `LaundryLoaded`, `LaundryError`), ensuring predictable UI rendering and testability.

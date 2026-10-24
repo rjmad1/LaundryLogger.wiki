@@ -1,3 +1,3 @@
 # 11 Known Limitations
 
-- Automated code-to-doc drift detection requires periodic CI job triggers.
+- Offline-first architecture currently stores data locally per device; multi-device cloud synchronization requires manual backup import/export.

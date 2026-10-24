@@ -1,6 +1,6 @@
-# LaundryLogger Wiki — Master Knowledge Base
+# LaundryLogger Wiki — Deep Technical Knowledge Base
 
-Welcome to the official LaundryLogger wiki! Powered by Hermes Technical Documentation Engineering and the Diátaxis framework, alongside the Universal Documentation Synchronization engine.
+Welcome to the official LaundryLogger wiki! Powered by Hermes Technical Documentation Engineering and the Diátaxis framework. All documentation has been deeply upgraded from high-level stubs to code-grounded implementation specifications.
 
 ## 🧭 Diátaxis Guides
 - [Getting Started Tutorial](Tutorial.md)

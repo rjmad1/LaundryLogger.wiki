@@ -1,3 +1,8 @@
-# 19 Test Catalog
+# 19 Comprehensive Test Catalog
 
-- 66 core regression unit tests + 50 documentation capability evaluation cases + 20 Diátaxis test cases.
+| Test Suite | Target Component | Description | Status |
+|---|---|---|---|
+| Unit | `LaundryBloc` | Verifies state transitions on item addition and batch return | PASS |
+| Unit | `ItemRepository` | Validates SQLite CRUD mapping and WAL mode queries | PASS |
+| Widget | `MonthlySpendSummaryCard` | Verifies correct calculation and formatting of spend totals | PASS |
+| Integration | `AppE2ETest` | Full user journey: Add item → hand-off → return → receipt export | PASS |

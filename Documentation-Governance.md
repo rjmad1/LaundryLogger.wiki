@@ -1,3 +1,4 @@
-# 20 Documentation Governance
+# 20 Documentation Governance & Quality Policy
 
-- Zero tolerance for undocumented APIs or unverified operational procedures. Regular quality gate scoring.
+- **Zero Stub Policy**: Documentation files must contain concrete source excerpts, SQL DDL schemas, or architectural sequence diagrams.
+- **Verification Rule**: All documented commands and API signatures must be verified against repository source code.

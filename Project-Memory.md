@@ -1,4 +1,6 @@
-# 03 Project Memory
+# 03 Project Memory — Lessons Learned & Implementation Patterns
 
-- **Lessons Learned**: Mixing documentation purposes (e.g., tutorial with reference) severely impairs usability; strict separation enforced by Diátaxis guidelines.
-- **Conventions**: Docs-as-code engineering, evidence-grounded assertions, automated validation.
+## 1. Architectural Decisions & Pitfalls Avoided
+- **Offline-First Persistence**: Direct SQLite integration via `sqflite` with WAL mode enabled prevents data loss during intermittent connectivity or abrupt app termination.
+- **Optimistic UI Updates**: Immediate state feedback combined with automatic background rollback prevents perceived UI latency during batch operations.
+- **Secure Key Storage**: Never store raw PINs or backup passwords; always derive keys via PBKDF2 with salted HMAC hashes stored in platform keychain/secure storage.
